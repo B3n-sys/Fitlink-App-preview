@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitlink - App Preview</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="phone-frame">
+  <div id="screen" class="screen active" data-screen="splash">
+    <div class="splash-screen">
+      <img src="assets/fitlink-logo.png" alt="Fitlink Logo" class="logo">
+      <h1 class="slogan">Sweat. Snap. Connect.</h1>
+      <button onclick="nextScreen('welcome')">Get Started</button>
+    </div>
+  </div>
+
+  <div id="welcome" class="screen" data-screen="welcome">
+    <h2>Welcome to Fitlink</h2>
+    <p>Connect through fitness with stories, snaps, and chat.</p>
+    <button onclick="nextScreen('quiz')">Next</button>
+  </div>
+
+  <div id="quiz" class="screen" data-screen="quiz">
+    <h2>Onboarding Quiz</h2>
+    <p>What motivates you most?</p>
+    <button onclick="nextScreen('persona')">Aesthetics</button>
+    <button onclick="nextScreen('persona')">Strength</button>
+    <button onclick="nextScreen('persona')">Social</button>
+  </div>
+
+  <div id="persona" class="screen" data-screen="persona">
+    <h2>Your Persona: Social Sharer</h2>
+    <p>You thrive on community and sharing progress.</p>
+    <button onclick="nextScreen('feed')">Continue</button>
+  </div>
+
+  <div id="feed" class="screen" data-screen="feed">
+    <h2>Feed</h2>
+    <p>See snaps, join groups, and find challenges.</p>
+    <button onclick="nextScreen('snap')">Post Snap</button>
+    <button onclick="nextScreen('groups')">Groups</button>
+  </div>
+
+  <div id="snap" class="screen" data-screen="snap">
+    <h2>Snap Composer</h2>
+    <p>Take a quick snap of your workout and tag your group.</p>
+    <button onclick="nextScreen('feed')">Back to Feed</button>
+  </div>
+
+  <div id="groups" class="screen" data-screen="groups">
+    <h2>Groups</h2>
+    <p>Chat and share progress with your fitness crew.</p>
+    <button onclick="nextScreen('challenges')">View Challenges</button>
+  </div>
+
+  <div id="challenges" class="screen" data-screen="challenges">
+    <h2>Challenges</h2>
+    <p>Join weekly fitness challenges and climb leaderboards.</p>
+    <button onclick="nextScreen('feed')">Return to Feed</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
